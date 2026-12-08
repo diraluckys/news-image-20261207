@@ -1,0 +1,663 @@
+{
+ "date_line": "Monday, 7 December 2026 — 35 stories from every region",
+ "leads": [
+  {
+   "n": 1,
+   "place": "London",
+   "region": "Europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "status": "CONFIRMED",
+   "headline": "Zelenskyy in London as UK pledges missiles",
+   "summary": [
+    "Zelenskyy told the Crimea Platform summit Russia plans more hybrid attacks on London's financial centre; PM Burnham pledged long-range missiles from next month."
+   ],
+   "motif": "flags"
+  },
+  {
+   "n": 2,
+   "place": "Seoul",
+   "region": "Asia",
+   "lat": 37.5665,
+   "lon": 126.978,
+   "status": "CONFIRMED",
+   "headline": "LG Energy halts all plants after cyberattack",
+   "summary": [
+    "LG Energy Solution said Monday it suspended all plants after Sunday's cyberattack, then resumed seven of fifteen after security checks."
+   ],
+   "motif": "gear"
+  },
+  {
+   "n": 3,
+   "place": "Barkin Ladi",
+   "region": "Africa",
+   "lat": 9.5333,
+   "lon": 8.9,
+   "status": "CONFIRMED",
+   "headline": "Tinubu sends troops after Plateau attacks kill 80",
+   "summary": [
+    "President Bola Tinubu ordered troops deployed and an investigation after weekend attacks in Plateau State killed at least 80 people."
+   ],
+   "motif": "flame"
+  }
+ ],
+ "grid": [
+  {
+   "n": 4,
+   "place": "Fujairah",
+   "region": "Middle East",
+   "lat": 25.171,
+   "lon": 56.326,
+   "status": "CONFIRMED",
+   "headline": "Six tankers attacked off UAE coast",
+   "summary": [
+    "Six tanker attacks possibly hit the UAE coast in 48 hours; supertanker Desh Viraat was struck Friday."
+   ],
+   "motif": "waves"
+  },
+  {
+   "n": 5,
+   "place": "Tokyo",
+   "region": "Asia",
+   "lat": 35.6762,
+   "lon": 139.6503,
+   "status": "CONFIRMED",
+   "headline": "Japan's biggest IPO of 2026 cancelled",
+   "summary": [
+    "WHI Holdings cancelled its ¥105bn IPO, Japan's biggest of 2026, to prioritise its data-leak response."
+   ],
+   "motif": "chart"
+  },
+  {
+   "n": 6,
+   "place": "Mexico City",
+   "region": "Latin America",
+   "lat": 19.4326,
+   "lon": -99.1332,
+   "status": "CONFIRMED",
+   "headline": "Mexico raises minimum wage 10.5%",
+   "summary": [
+    "Mexico announced a 10.5% minimum-wage rise for 2027, to 10,588 pesos; the border wage rises 5%."
+   ],
+   "motif": "coin"
+  },
+  {
+   "n": 7,
+   "place": "Beverly Hills",
+   "region": "North America",
+   "lat": 34.0736,
+   "lon": -118.4004,
+   "status": "CONFIRMED",
+   "headline": "'The Odyssey' leads Golden Globe nods",
+   "summary": [
+    "Golden Globe nominations were announced Monday; 'The Odyssey' leads film with nine."
+   ],
+   "motif": "crown"
+  },
+  {
+   "n": 8,
+   "place": "Vandenberg",
+   "region": "North America",
+   "lat": 34.742,
+   "lon": -120.5724,
+   "status": "CONFIRMED",
+   "headline": "SpaceX launches 32 Eutelsat satellites",
+   "summary": [
+    "A SpaceX Falcon 9 lifted off from Vandenberg carrying 32 satellites for French operator Eutelsat."
+   ],
+   "motif": "rocket"
+  },
+  {
+   "n": 9,
+   "place": "Jerusalem",
+   "region": "Middle East",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "status": "CONFIRMED",
+   "headline": "Knesset countdown starts for Eisenkot vote",
+   "summary": [
+    "Knesset Speaker Matan Kahana notified parliament that Gadi Eisenkot was ready to form a government."
+   ],
+   "motif": "scales"
+  },
+  {
+   "n": 10,
+   "place": "Wamena",
+   "region": "Asia",
+   "lat": -4.098,
+   "lon": 138.951,
+   "status": "CONFIRMED",
+   "headline": "Indonesia airlifts 806 from riot-hit Wamena",
+   "summary": [
+    "Indonesia's military evacuated 806 people from Wamena to Jayapura after riots killed at least 64."
+   ],
+   "motif": "hand"
+  },
+  {
+   "n": 11,
+   "place": "Taipei",
+   "region": "Asia",
+   "lat": 25.032,
+   "lon": 121.5654,
+   "status": "CONFIRMED",
+   "headline": "Taiwan stocks plunge 4.7% on Nvidia review",
+   "summary": [
+    "Taiwan's Taiex fell 4.7% after Nvidia said it was reviewing controlled-product shipments in Taiwan."
+   ],
+   "motif": "chart"
+  },
+  {
+   "n": 12,
+   "place": "Durban",
+   "region": "Africa",
+   "lat": -29.8587,
+   "lon": 31.0218,
+   "status": "CONFIRMED",
+   "headline": "Transnet restores cyber-hit port terminals",
+   "summary": [
+    "Transnet said Monday all five container terminals hit by malware should be fully operational by day's end."
+   ],
+   "motif": "city"
+  },
+  {
+   "n": 13,
+   "place": "Paris",
+   "region": "Europe",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "status": "CONFIRMED",
+   "headline": "Notre-Dame unveils six new stained-glass windows",
+   "summary": [
+    "Notre-Dame unveiled six contemporary stained-glass windows by Claire Tabouret, replacing 1860s panes."
+   ],
+   "motif": "arch"
+  },
+  {
+   "n": 14,
+   "place": "Oslo",
+   "region": "Europe",
+   "lat": 59.9139,
+   "lon": 10.7522,
+   "status": "CONFIRMED",
+   "headline": "Norway seals budget deal with Greens",
+   "summary": [
+    "Norway's Labour government struck a budget deal with the Greens, who won wider Arctic drilling limits."
+   ],
+   "motif": "leaf"
+  },
+  {
+   "n": 15,
+   "place": "Vatican City",
+   "region": "Europe",
+   "lat": 41.9022,
+   "lon": 12.4539,
+   "status": "OFFICIAL",
+   "headline": "Pope Leo XIV to visit Croatia and Slovenia",
+   "summary": [
+    "The Vatican announced Pope Leo XIV will visit Croatia on 15–16 May 2027, then Slovenia on 16–17 May."
+   ],
+   "motif": "dome"
+  },
+  {
+   "n": 16,
+   "place": "New Delhi",
+   "region": "Asia",
+   "lat": 28.6129,
+   "lon": 77.2431,
+   "status": "OFFICIAL",
+   "headline": "Modi opens India Biennale at Purana Qila",
+   "summary": [
+    "Prime Minister Narendra Modi inaugurated The India Biennale '26 at Purana Qila, a 108-day showcase."
+   ],
+   "motif": "book"
+  },
+  {
+   "n": 17,
+   "place": "Honolulu",
+   "region": "North America",
+   "lat": 21.3069,
+   "lon": -157.8583,
+   "status": "OFFICIAL",
+   "headline": "Pearl Harbor marked 85 years on",
+   "summary": [
+    "Flags flew at half-staff nationwide for Pearl Harbor Remembrance Day, the attack's 85th anniversary."
+   ],
+   "motif": "flags"
+  },
+  {
+   "n": 18,
+   "place": "Dead Sea",
+   "region": "Middle East",
+   "lat": 31.53,
+   "lon": 35.58,
+   "status": "OFFICIAL",
+   "headline": "Jordan opens Humanity in War conference",
+   "summary": [
+    "Jordan opened the Humanity in War conference at the Dead Sea, backed by over 100 countries."
+   ],
+   "motif": "globe"
+  }
+ ],
+ "list": [
+  {
+   "n": 19,
+   "place": "London",
+   "headline": "UK–Swiss trade deal signed",
+   "region": "Europe"
+  },
+  {
+   "n": 20,
+   "place": "Paris",
+   "headline": "Le Pen backs bad 2027 budget",
+   "region": "Europe"
+  },
+  {
+   "n": 21,
+   "place": "Frankfurt",
+   "headline": "Eurozone morale falls to 0.7",
+   "region": "Europe"
+  },
+  {
+   "n": 22,
+   "place": "Brussels",
+   "headline": "EU opens Ukraine talks",
+   "region": "Europe"
+  },
+  {
+   "n": 23,
+   "place": "Santa Clara",
+   "headline": "Nvidia shares fall 5.3%",
+   "region": "North America"
+  },
+  {
+   "n": 24,
+   "place": "Albuquerque",
+   "headline": "Code Talker dies at 101",
+   "region": "North America"
+  },
+  {
+   "n": 25,
+   "place": "Singapore",
+   "headline": "StanChart banking back",
+   "region": "Asia"
+  },
+  {
+   "n": 26,
+   "place": "Beijing",
+   "headline": "Reko Diq attack condemned",
+   "region": "Asia"
+  },
+  {
+   "n": 27,
+   "place": "Lumut",
+   "headline": "Malaysia repatriates 1,450",
+   "region": "Asia"
+  },
+  {
+   "n": 28,
+   "place": "Melbourne",
+   "headline": "Big Build: 'can't recall'",
+   "region": "Oceania"
+  },
+  {
+   "n": 29,
+   "place": "Perth",
+   "headline": "Australia-NZ Test series opens",
+   "region": "Oceania"
+  },
+  {
+   "n": 30,
+   "place": "Baidoa",
+   "headline": "Baidoa toll rises to at least 40",
+   "region": "Africa"
+  },
+  {
+   "n": 31,
+   "place": "Riyadh",
+   "headline": "Riyadh flight bans extended",
+   "region": "Middle East"
+  },
+  {
+   "n": 32,
+   "place": "São Paulo",
+   "headline": "Brazil fiscal package due",
+   "region": "Latin America"
+  },
+  {
+   "n": 33,
+   "place": "Caracas",
+   "headline": "More returns than exits",
+   "region": "Latin America"
+  },
+  {
+   "n": 34,
+   "place": "Geneva",
+   "headline": "Chess Game 11 under way",
+   "region": "Europe"
+  },
+  {
+   "n": 35,
+   "place": "Daejeon",
+   "headline": "Laser builds brain memory",
+   "region": "Asia"
+  }
+ ],
+ "pins": [
+  {
+   "n": 1,
+   "place": "London",
+   "region": "Europe",
+   "lat": 51.5074,
+   "lon": -0.1278
+  },
+  {
+   "n": 2,
+   "place": "Seoul",
+   "region": "Asia",
+   "lat": 37.5665,
+   "lon": 126.978
+  },
+  {
+   "n": 3,
+   "place": "Barkin Ladi",
+   "region": "Africa",
+   "lat": 9.5333,
+   "lon": 8.9
+  },
+  {
+   "n": 4,
+   "place": "Fujairah",
+   "region": "Middle East",
+   "lat": 25.171,
+   "lon": 56.326
+  },
+  {
+   "n": 5,
+   "place": "Tokyo",
+   "region": "Asia",
+   "lat": 35.6762,
+   "lon": 139.6503
+  },
+  {
+   "n": 6,
+   "place": "Mexico City",
+   "region": "Latin America",
+   "lat": 19.4326,
+   "lon": -99.1332
+  },
+  {
+   "n": 7,
+   "place": "Beverly Hills",
+   "region": "North America",
+   "lat": 34.0736,
+   "lon": -118.4004
+  },
+  {
+   "n": 8,
+   "place": "Vandenberg",
+   "region": "North America",
+   "lat": 34.742,
+   "lon": -120.5724
+  },
+  {
+   "n": 9,
+   "place": "Jerusalem",
+   "region": "Middle East",
+   "lat": 31.7683,
+   "lon": 35.2137
+  },
+  {
+   "n": 10,
+   "place": "Wamena",
+   "region": "Asia",
+   "lat": -4.098,
+   "lon": 138.951
+  },
+  {
+   "n": 11,
+   "place": "Taipei",
+   "region": "Asia",
+   "lat": 25.032,
+   "lon": 121.5654
+  },
+  {
+   "n": 12,
+   "place": "Durban",
+   "region": "Africa",
+   "lat": -29.8587,
+   "lon": 31.0218
+  },
+  {
+   "n": 13,
+   "place": "Paris",
+   "region": "Europe",
+   "lat": 48.8566,
+   "lon": 2.3522
+  },
+  {
+   "n": 14,
+   "place": "Oslo",
+   "region": "Europe",
+   "lat": 59.9139,
+   "lon": 10.7522
+  },
+  {
+   "n": 15,
+   "place": "Vatican City",
+   "region": "Europe",
+   "lat": 41.9022,
+   "lon": 12.4539
+  },
+  {
+   "n": 16,
+   "place": "New Delhi",
+   "region": "Asia",
+   "lat": 28.6129,
+   "lon": 77.2431
+  },
+  {
+   "n": 17,
+   "place": "Honolulu",
+   "region": "North America",
+   "lat": 21.3069,
+   "lon": -157.8583
+  },
+  {
+   "n": 18,
+   "place": "Dead Sea",
+   "region": "Middle East",
+   "lat": 31.53,
+   "lon": 35.58
+  },
+  {
+   "n": 19,
+   "place": "London",
+   "region": "Europe",
+   "lat": 51.5074,
+   "lon": -0.1278
+  },
+  {
+   "n": 20,
+   "place": "Paris",
+   "region": "Europe",
+   "lat": 48.8566,
+   "lon": 2.3522
+  },
+  {
+   "n": 21,
+   "place": "Frankfurt",
+   "region": "Europe",
+   "lat": 50.1109,
+   "lon": 8.6821
+  },
+  {
+   "n": 22,
+   "place": "Brussels",
+   "region": "Europe",
+   "lat": 50.8503,
+   "lon": 4.3517
+  },
+  {
+   "n": 23,
+   "place": "Santa Clara",
+   "region": "North America",
+   "lat": 37.3541,
+   "lon": -121.9552
+  },
+  {
+   "n": 24,
+   "place": "Albuquerque",
+   "region": "North America",
+   "lat": 35.0844,
+   "lon": -106.6504
+  },
+  {
+   "n": 25,
+   "place": "Singapore",
+   "region": "Asia",
+   "lat": 1.3521,
+   "lon": 103.8198
+  },
+  {
+   "n": 26,
+   "place": "Beijing",
+   "region": "Asia",
+   "lat": 39.9042,
+   "lon": 116.4074
+  },
+  {
+   "n": 27,
+   "place": "Lumut",
+   "region": "Asia",
+   "lat": 4.227,
+   "lon": 100.629
+  },
+  {
+   "n": 28,
+   "place": "Melbourne",
+   "region": "Oceania",
+   "lat": -37.8136,
+   "lon": 144.9631
+  },
+  {
+   "n": 29,
+   "place": "Perth",
+   "region": "Oceania",
+   "lat": -31.9505,
+   "lon": 115.8605
+  },
+  {
+   "n": 30,
+   "place": "Baidoa",
+   "region": "Africa",
+   "lat": 3.113,
+   "lon": 43.649
+  },
+  {
+   "n": 31,
+   "place": "Riyadh",
+   "region": "Middle East",
+   "lat": 24.7136,
+   "lon": 46.6753
+  },
+  {
+   "n": 32,
+   "place": "São Paulo",
+   "region": "Latin America",
+   "lat": -23.5505,
+   "lon": -46.6333
+  },
+  {
+   "n": 33,
+   "place": "Caracas",
+   "region": "Latin America",
+   "lat": 10.4806,
+   "lon": -66.9036
+  },
+  {
+   "n": 34,
+   "place": "Geneva",
+   "region": "Europe",
+   "lat": 46.2195,
+   "lon": 6.18
+  },
+  {
+   "n": 35,
+   "place": "Daejeon",
+   "region": "Asia",
+   "lat": 36.3504,
+   "lon": 127.3845
+  }
+ ],
+ "utc_events": [
+  {
+   "time": "01:00",
+   "text": "LG halts all plants"
+  },
+  {
+   "time": "06:00",
+   "text": "Six tankers hit off UAE"
+  },
+  {
+   "time": "07:28",
+   "text": "Code Talker Begay dies"
+  },
+  {
+   "time": "12:00",
+   "text": "Zelenskyy London summit"
+  },
+  {
+   "time": "15:50",
+   "text": "SpaceX launches 32 satellites"
+  }
+ ],
+ "numbers": [
+  {
+   "label": "S&P 500",
+   "value": "7,297.07",
+   "change": "-1.47%"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "24,186.78",
+   "change": "-2.37%"
+  },
+  {
+   "label": "Dow",
+   "value": "50,760.79",
+   "change": "-0.77%"
+  },
+  {
+   "label": "VIX",
+   "value": "21.67",
+   "change": "+17.39%"
+  },
+  {
+   "label": "Gold",
+   "value": "$3,794.59",
+   "change": "+1.64%"
+  },
+  {
+   "label": "Brent",
+   "value": "$91.63",
+   "change": "-1.41%"
+  }
+ ],
+ "numbers_label": "Friday's close",
+ "date_check": [
+  "Tianwen-2 asteroid sample — 5 Dec",
+  "Eisenkot govt announced — 6 Dec",
+  "Hamas chief killed — 6 Dec",
+  "F-16 downed — 4 Dec"
+ ],
+ "sources": [
+  "Reuters",
+  "AP",
+  "AFP",
+  "BBC",
+  "The Guardian",
+  "PIB India",
+  "Petra",
+  "Cricket Australia"
+ ]
+}
